@@ -8,10 +8,12 @@
 
 [5] J.M. Peritt, R. Everett and A. Edelstein. Electrostatic fiber spreader including a corona discharge device. USA: US Secretary of Navy; 1993. [USP 5200620](https://patents.google.com/patent/US5200620A/en?oq=USP+5200620).
 
-[6] K. Kawabe, S. Tomoda and T. Matsuo. 1997 A pneumatic process for spreading reinforcing fiber tow Proc. 42nd Int. SAMPE USA (Anaheim, CA, USA) 6576.
+[6] K. Kawabe, S. Tomoda and T. Matsuo. Technology for Spreading Tow and its Application to Composite Materials. Part 1: A New Pneumatic Method for Spreading Carbon Tow. _Sen'i Kikai Gakkaishi (Journal of the Textile Machinery Society of Japan)_, 50(3):68-75, 1997. [DOI:10.4188/transjtmsj.50.3_T68](https://doi.org/10.4188/transjtmsj.50.3_T68)
 
-[7] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. [JP 2003-193895]().
+[7] K. Kawabe, S. Tomoda and T. Matsuo. A pneumatic process for spreading reinforcing fiber tow Proc. _42nd Int. SAMPE USA, Anaheim, CA, USA_, 65-76, 1997.
 
-[8] K. Kawabe. 2008 New Spreading Technology for Carbon Fiber Tow and Its Application to Composite Materials Sen'i Gakkaishi 64(8):262-267 [in Japanese]
+[8] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. [JP 2003-193895]().
 
-[9] H. Sasayama and S. Tomoda. 2009 New Carbon Fiber Tow-Spread Technology and Applications to Advanced Composite Materials S.A.M.P.E. journal 45(2):6-17
+[9] K. Kawabe. New Spreading Technology for Carbon Fiber Tow and Its Application to Composite Materials _Sen'i Kikai Gakkaishi (Journal of the Textile Machinery Society of Japan)_ 64(8):262-267, 2008 [in Japanese].
+
+[10] H. Sasayama and S. Tomoda. New Carbon Fiber Tow-Spread Technology and Applications to Advanced Composite Materials S.A.M.P.E. journal 45(2):6-17, 2009.
