@@ -1,9 +1,17 @@
 [1] C. Daniels. Pneumatic spreading of laments. USA: Space Systems/Loral LLC; 1974. USP 3795944.
+
 [2] S. Iyer and L.T. Drzal. Method and system for spreading a tow of fibers. USA: Michigan State University; 1991. USP 5042122.
+
 [3] N. Nakagawa and Y. Ohsora. Fiber separator for producing fiber reinforced metallic or resin body. Japan: Ube Industries Ltd; 1992. USP 5101542.
+
 [4] J.L. Lifke, L.D. Busselle, D.J. Finley and B.W. Gordon. Method and apparatus for spreading fiber bundles. USA: Adherent Tech Inc; 2000. USP 6049956.
+
 [5] J.M. Peritt, R. Everett and A. Edelstein. Electrostatic fiber spreader including a corona discharge device. USA: US Secretary of Navy; 1993. USP 5200620.
+
 [6] K. Kawabe, S. Tomoda and T. Matsuo. 1997 A pneumatic process for spreading reinforcing fiber tow Proc. 42nd Int. SAMPE USA (Anaheim, CA, USA) 6576.
+
 [7] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. JP 2003-193895.
+
 [8] K. Kawabe. 2008 New Spreading Technology for Carbon Fiber Tow and Its Application to Composite Materials Sen'i Gakkaishi 64(8):262-267 [in Japanese]
+
 [9] H. Sasayama and S. Tomoda. 2009 New Carbon Fiber Tow-Spread Technology and Applications to Advanced Composite Materials S.A.M.P.E. journal 45(2):6-17
