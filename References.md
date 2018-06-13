@@ -1,16 +1,16 @@
-[1] C. Daniels. Pneumatic spreading of filaments. USA: Space Systems/Loral LLC; 1974. USP 3795944.[USP 3795944](https://patents.google.com/patent/US4871491) 
+[1] C. Daniels. Pneumatic spreading of filaments. USA: Space Systems/Loral LLC; 1974. [USP 3795944](https://patents.google.com/patent/US3795944A/en?oq=USP+3795944).
 
-[2] S. Iyer and L.T. Drzal. Method and system for spreading a tow of fibers. USA: Michigan State University; 1991. USP 5042122.
+[2] S. Iyer and L.T. Drzal. Method and system for spreading a tow of fibers. USA: Michigan State University; 1991. [USP 5042122](https://patents.google.com/patent/US5042122A/en?oq=USP+5042122).
 
-[3] N. Nakagawa and Y. Ohsora. Fiber separator for producing fiber reinforced metallic or resin body. Japan: Ube Industries Ltd; 1992. USP 5101542.
+[3] N. Nakagawa and Y. Ohsora. Fiber separator for producing fiber reinforced metallic or resin body. Japan: Ube Industries Ltd; 1992. [USP 5101542](https://patents.google.com/patent/US5101542A/en?oq=USP+5101542).
 
-[4] J.L. Lifke, L.D. Busselle, D.J. Finley and B.W. Gordon. Method and apparatus for spreading fiber bundles. USA: Adherent Tech Inc; 2000. USP 6049956.
+[4] J.L. Lifke, L.D. Busselle, D.J. Finley and B.W. Gordon. Method and apparatus for spreading fiber bundles. USA: Adherent Tech Inc; 2000. [USP 6049956](https://patents.google.com/patent/US6049956A/en?oq=USP+6049956).
 
-[5] J.M. Peritt, R. Everett and A. Edelstein. Electrostatic fiber spreader including a corona discharge device. USA: US Secretary of Navy; 1993. USP 5200620.
+[5] J.M. Peritt, R. Everett and A. Edelstein. Electrostatic fiber spreader including a corona discharge device. USA: US Secretary of Navy; 1993. [USP 5200620](https://patents.google.com/patent/US5200620A/en?oq=USP+5200620).
 
 [6] K. Kawabe, S. Tomoda and T. Matsuo. 1997 A pneumatic process for spreading reinforcing fiber tow Proc. 42nd Int. SAMPE USA (Anaheim, CA, USA) 6576.
 
-[7] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. JP 2003-193895.
+[7] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. [JP 2003-193895]().
 
 [8] K. Kawabe. 2008 New Spreading Technology for Carbon Fiber Tow and Its Application to Composite Materials Sen'i Gakkaishi 64(8):262-267 [in Japanese]
 
