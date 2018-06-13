@@ -12,7 +12,7 @@
 
 [7] K. Kawabe, S. Tomoda and T. Matsuo. A pneumatic process for spreading reinforcing fiber tow Proc. _42nd Int. SAMPE USA, Anaheim, CA, USA_, 65-76, 1997.
 
-[8] K. Kawabe and S. Tomoda. Method of producing a spread multi- lament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. [JP 2003-193895]().
+[8] K. Kawabe and S. Tomoda. Method of producing a spread multi-filament bundle and an apparatus used in the same. Japan: Fukui Prefectural Government; 2003. [US20060137156A1](https://patents.google.com/patent/US20060137156A1/en?oq=US20060137156A1).
 
 [9] K. Kawabe. New Spreading Technology for Carbon Fiber Tow and Its Application to Composite Materials _Sen'i Kikai Gakkaishi (Journal of the Textile Machinery Society of Japan)_ 64(8):262-267, 2008 [in Japanese].
 
