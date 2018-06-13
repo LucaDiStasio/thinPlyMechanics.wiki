@@ -1,4 +1,4 @@
-[ # 1 {#daniels1974}] C. Daniels. Pneumatic spreading of laments. USA: Space Systems/Loral LLC; 1974. USP 3795944.
+# 1 C. Daniels. Pneumatic spreading of laments. USA: Space Systems/Loral LLC; 1974. USP 3795944. {#daniels1974} 
 
 [2] S. Iyer and L.T. Drzal. Method and system for spreading a tow of fibers. USA: Michigan State University; 1991. USP 5042122.
 
