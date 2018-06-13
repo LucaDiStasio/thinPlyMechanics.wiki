@@ -7,6 +7,6 @@
 + [**The Boundary Element Method**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-Boundary-Element-Method)
 + [**The Finite Element Method**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-Finite-Element-Method)
 + [**The eXtended Finite Element Method**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-eXtended-Finite-Element Method)
-4. [**Characterization of crack initiation**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Characterization-of-crack-initiation)
+4. [**Characterization of crack initiation and propagation**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Characterization-of-crack-initiation)
 + [**The Virtual Crack Closure Technique**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-Virtual-Crack-Closure-Technique)
 + [**The J integral method**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-J-integral-method)
