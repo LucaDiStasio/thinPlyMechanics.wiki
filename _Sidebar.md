@@ -11,3 +11,7 @@
     1. [**The Virtual Crack Closure Technique**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-Virtual-Crack-Closure-Technique)
     2. [**The J integral method**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/The-J-integral-method)
 5. [**References**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/References)
+6. [**Appendices**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Appendices)
+    1. [**Publications, seminars & talks**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Publications-seminars-talks)
+    2. [**About me**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/About-me)
+    3. [**Curriculum vitae**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Publications-seminars-talks)
