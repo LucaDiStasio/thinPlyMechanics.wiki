@@ -1,4 +1,4 @@
-#Micromechanical modeling of intralaminar damage in Thin-ply Fiber Reinforced Polymer Composite laminates!
+# Micromechanical modeling of intralaminar damage in Thin-ply Fiber Reinforced Polymer Composite laminates
 
 [[/images/P1010044.JPG|alt=octocat]]
 
