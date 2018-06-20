@@ -14,4 +14,4 @@
 6. [**Appendices**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Appendices)
     1. [**Publications, seminars & talks**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Publications-seminars-talks)
     2. [**About me**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/About-me)
-    3. [**Curriculum vitae**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/Publications-seminars-talks)
+    3. [**Curriculum vitae**](https://github.com/LucaDiStasio/thinPlyMechanics/wiki/cv)
