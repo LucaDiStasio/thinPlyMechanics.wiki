@@ -16,6 +16,12 @@
 
 # Education & courses
 
+## Higher education
+
+## Courses & seminars
+
+## Vocational training
+
 ## Honors & awards
 
 # Computer skills
